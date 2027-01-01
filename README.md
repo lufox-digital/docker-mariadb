@@ -1,5 +1,8 @@
 # MariaDB Docker Image
 
+> [!IMPORTANT]
+> This project is no longer maintained. The image stays available and gets no updates. Use the [official MariaDB image](https://hub.docker.com/_/mariadb).
+
 [![](https://images.microbadger.com/badges/image/vergissberlin/debian-development.svg)](https://microbadger.com/images/vergissberlin/debian-development "Get your own image badge on microbadger.com")
 [![](https://images.microbadger.com/badges/version/netresearch/docker-mariadb.svg)](https://microbadger.com/images/netresearch/docker-mariadb "Get your own version badge on microbadger.com")
 
